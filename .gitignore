@@ -1,0 +1,6 @@
+.DS_Store 
+.venv/ 
+__pycache__/ 
+.ipynb_checkpoints/ 
+diabetes_data/diabetic_data.csv
+diabetes_data/diabetic_data_cleaned.csv
